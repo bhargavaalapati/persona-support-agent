@@ -1,0 +1,161 @@
+Title: Understanding API Rate Limits
+
+API rate limits help ensure fair usage, platform reliability, and consistent performance for all customers. To prevent excessive traffic from impacting service availability, our platform enforces request limits on all API endpoints.
+
+Standard Rate Limits
+
+The default API rate limit for most accounts is 1,000 requests per minute per API key. This limit applies to the total number of requests made using a specific API credential during a rolling one-minute window.
+
+Rate limits are designed to:
+
+* Protect platform stability and availability.
+* Prevent abuse and accidental traffic spikes.
+* Ensure fair resource allocation across all customers.
+* Maintain predictable API performance.
+
+Each API key is evaluated independently. If your organization uses multiple API keys, rate limits are tracked separately for each key unless otherwise specified in your plan.
+
+What Happens When a Rate Limit Is Exceeded
+
+If your application exceeds the allowed request threshold, the API will temporarily reject additional requests and return an HTTP 429 response.
+
+HTTP Status Code:
+429 Too Many Requests
+
+This response indicates that your application has sent more requests than allowed within the current rate limit window.
+
+When a 429 response occurs, no further processing will be performed for the affected request. Your application should wait until the rate limit resets before sending additional requests.
+
+Rate Limit Response Headers
+
+To help applications manage request volume efficiently, API responses include rate limit information in response headers.
+
+Important headers include:
+
+X-RateLimit-Remaining
+
+Indicates the number of requests remaining in the current rate limit window before throttling occurs.
+
+Example:
+
+X-RateLimit-Remaining: 245
+
+This means your application can make 245 additional requests before reaching the limit.
+
+X-RateLimit-Reset
+
+Indicates when the current rate limit window will reset. Applications can use this value to determine when it is safe to resume requests after throttling.
+
+Example:
+
+X-RateLimit-Reset: 1712345678
+
+Developers should use this value to calculate wait times and prevent unnecessary retry attempts.
+
+Best Practices for Handling Rate Limits
+
+To ensure reliable API integrations, follow these recommendations:
+
+Monitor Rate Limit Headers
+
+Always inspect rate limit response headers and proactively reduce request volume when approaching the limit.
+
+Implement Exponential Backoff
+
+When receiving HTTP 429 responses, use exponential backoff instead of immediate retries.
+
+Example retry pattern:
+
+* First retry: wait 1 second
+* Second retry: wait 2 seconds
+* Third retry: wait 4 seconds
+* Fourth retry: wait 8 seconds
+
+This approach reduces server load and improves overall system stability.
+
+Avoid Aggressive Polling
+
+Instead of repeatedly querying the API for updates, consider:
+
+* Using webhooks when available.
+* Increasing polling intervals.
+* Caching frequently requested data.
+* Requesting only necessary resources.
+
+Batch Requests Where Possible
+
+If supported by the API, combine multiple operations into fewer requests to reduce overall traffic and improve efficiency.
+
+Optimize Client Applications
+
+Review application logic to identify unnecessary or duplicate API calls. Efficient request management reduces the likelihood of throttling and improves application performance.
+
+Common Causes of Rate Limit Exceedance
+
+Applications may hit rate limits due to:
+
+* Infinite retry loops.
+* Misconfigured polling intervals.
+* High-volume automated scripts.
+* Large-scale data synchronization jobs.
+* Multiple services sharing a single API key.
+* Lack of response caching.
+
+Monitoring API Usage
+
+Organizations with high API usage should regularly monitor request patterns and consumption trends.
+
+Recommended monitoring practices include:
+
+* Tracking requests per minute.
+* Monitoring 429 response frequency.
+* Logging rate limit headers.
+* Reviewing application retry behavior.
+* Identifying traffic spikes during peak workloads.
+
+Troubleshooting HTTP 429 Errors
+
+If your application frequently receives HTTP 429 responses:
+
+1. Review current request volume.
+2. Check the X-RateLimit-Remaining header.
+3. Respect the X-RateLimit-Reset value.
+4. Implement exponential backoff logic.
+5. Reduce unnecessary requests.
+6. Introduce caching where appropriate.
+7. Consider workload distribution across multiple services if permitted.
+
+If issues persist, review your integration architecture or contact support for guidance.
+
+Enterprise Plan Custom Limits
+
+Organizations on Enterprise plans may be eligible for custom rate limit configurations based on business requirements and expected workload.
+
+Custom rate limits may be considered for:
+
+* High-volume production applications.
+* Large-scale integrations.
+* Data synchronization services.
+* Mission-critical business workflows.
+* Multi-region deployments.
+
+To request a rate limit review, contact your dedicated Customer Success Manager and provide details about your expected request volume, use case, and performance requirements.
+
+Frequently Asked Questions
+
+Q: Does the rate limit apply to individual users or API keys?
+A: The standard limit applies per API key unless otherwise specified by your subscription plan.
+
+Q: Will rate-limited requests be processed later automatically?
+A: No. Requests that receive an HTTP 429 response must be retried by your application after the rate limit window resets.
+
+Q: Can rate limits change over time?
+A: Rate limits may vary by plan, service tier, endpoint category, or contractual agreement.
+
+Q: Are all API endpoints subject to the same limits?
+A: Most endpoints follow standard rate limit policies, though certain endpoints may have additional restrictions depending on resource usage.
+
+Q: How can I reduce the likelihood of hitting rate limits?
+A: Implement caching, use webhooks when available, monitor rate limit headers, and apply exponential backoff strategies for retries.
+
+For additional assistance regarding API usage, performance optimization, or custom rate limit requests, contact your administrator, Customer Success Manager, or support team.

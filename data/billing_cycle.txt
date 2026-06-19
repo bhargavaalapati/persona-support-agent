@@ -1,0 +1,174 @@
+Title: Billing Cycle and Invoicing
+
+Our platform offers flexible subscription billing options designed to accommodate organizations of different sizes and usage requirements. Customers can choose between Monthly and Annual billing cycles depending on their preferred payment schedule and budgeting needs.
+
+Billing Cycle Overview
+
+When you subscribe to a paid plan, your billing cycle begins on the exact date and time the upgrade is completed. This date becomes your recurring billing anniversary.
+
+For Monthly subscriptions:
+
+* Billing occurs once every month.
+* Renewal charges are processed on the same calendar day each month whenever possible.
+* Access to paid features continues as long as the subscription remains active and payments are successful.
+
+For Annual subscriptions:
+
+* Billing occurs once every year.
+* Renewal charges are processed on the annual subscription anniversary date.
+* Annual plans may provide cost savings compared to monthly subscriptions depending on your selected plan.
+
+Subscription Renewals
+
+All active subscriptions renew automatically at the end of each billing cycle unless canceled before the renewal date.
+
+Prior to renewal, customers should ensure that:
+
+* Payment information is current.
+* Billing contacts are accurate.
+* Purchase approvals have been completed if required by their organization.
+
+Failed payments may result in retry attempts, billing notifications, or service restrictions depending on account status and plan policies.
+
+Invoice Generation
+
+Invoices are generated automatically for all subscription charges.
+
+Each invoice typically includes:
+
+* Subscription plan details.
+* Billing period covered.
+* Number of licensed users or seats.
+* Applicable taxes and fees where required.
+* Total amount charged.
+* Payment status.
+* Invoice identification number.
+
+Invoices are sent automatically to the billing email address associated with the account.
+
+Organizations should ensure that their billing email remains up to date to avoid missing invoices, payment receipts, renewal notifications, or billing-related communications.
+
+Prorated Charges
+
+If additional seats, licenses, or users are added during an active billing cycle, charges are prorated automatically.
+
+Proration means that customers are only charged for the remaining portion of the current billing period rather than the full subscription amount.
+
+Example:
+
+If a monthly subscription has 10 days remaining and a new user seat is added, only the cost associated with those remaining 10 days will be charged during the current cycle.
+
+At the next renewal, the additional seat will be included in the regular recurring subscription amount.
+
+Proration helps ensure fair and accurate billing when subscription changes occur during an active billing period.
+
+Adding or Removing Seats
+
+When modifying the number of users on your subscription:
+
+* Newly added seats may generate prorated charges.
+* Removed seats may affect future billing cycles depending on your plan terms.
+* Changes may take effect immediately or at the next renewal period based on account configuration.
+
+Administrators should review subscription changes carefully before confirming updates.
+
+Payment Processing
+
+All subscription payments are processed securely through Stripe.
+
+Payment information is handled using industry-standard security practices designed to protect sensitive financial data.
+
+Supported payment methods may include:
+
+* Credit cards
+* Debit cards
+* Corporate payment cards
+* Other payment options supported by Stripe in your region
+
+For security reasons, our platform does not store complete payment card details directly on application servers.
+
+Managing Billing Information
+
+Administrators can manage billing information directly from the account settings area.
+
+Navigate to:
+
+Settings > Billing > Invoices
+
+From this section, you can:
+
+* Review current subscription details.
+* View invoice history.
+* Download past invoices.
+* Access payment receipts.
+* Update billing contact information.
+* Update payment methods.
+* Monitor upcoming charges.
+
+Keeping billing information accurate helps prevent service interruptions caused by failed or declined payments.
+
+Updating Payment Methods
+
+If your payment card expires or billing information changes, update your payment method as soon as possible.
+
+Common reasons to update payment details include:
+
+* Expired cards.
+* Reissued cards.
+* Bank changes.
+* Corporate payment method updates.
+* Billing address changes.
+
+After updating payment information, future subscription charges will use the newly saved payment method.
+
+Failed Payments
+
+A payment may fail for several reasons, including:
+
+* Insufficient funds.
+* Expired payment card.
+* Incorrect billing information.
+* Bank authorization issues.
+* Fraud prevention restrictions.
+
+If a payment fails:
+
+* The system may automatically retry the charge.
+* Billing notifications may be sent to administrators.
+* Subscription access may eventually be affected if payment issues remain unresolved.
+
+Reviewing and updating payment information promptly can help avoid service disruptions.
+
+Billing Email Management
+
+The billing email address receives important account communications, including:
+
+* Invoices.
+* Payment confirmations.
+* Renewal notifications.
+* Failed payment alerts.
+* Subscription change confirmations.
+
+Organizations should ensure that the billing email address is monitored regularly and remains accessible to authorized personnel.
+
+Frequently Asked Questions
+
+Q: When does my billing cycle begin?
+A: Your billing cycle begins on the exact date you upgrade to a paid plan.
+
+Q: Are invoices generated automatically?
+A: Yes. Invoices are generated and delivered automatically to the billing email associated with your account.
+
+Q: What happens if I add users during the middle of a billing cycle?
+A: Additional users are billed using prorated charges based on the remaining time in the current billing period.
+
+Q: Where can I access previous invoices?
+A: Navigate to Settings > Billing > Invoices to view and download historical invoices.
+
+Q: How are payments processed?
+A: All payments are processed securely through Stripe using supported payment methods.
+
+Q: Can I update my payment method at any time?
+A: Yes. Administrators can update payment methods through the Billing section of account settings.
+
+For additional billing assistance, subscription questions, invoice requests, or payment-related inquiries, please contact your account administrator or support team.

@@ -1,0 +1,202 @@
+Title: Troubleshooting 502 Bad Gateway Errors
+
+A 502 Bad Gateway error occurs when one server acting as a gateway or proxy receives an invalid, incomplete, or unexpected response from an upstream server. Although the request successfully reaches part of the infrastructure, communication between backend services fails before a valid response can be returned to the user.
+
+On our platform, 502 errors are typically temporary and often resolve automatically within a short period of time. These errors may occur during infrastructure updates, deployment activities, temporary network interruptions, or unexpected spikes in system traffic.
+
+What Does a 502 Bad Gateway Error Mean
+
+When you access the platform through a web browser or API client, your request passes through several layers of infrastructure before reaching the application services responsible for processing it.
+
+A 502 Bad Gateway response generally indicates that:
+
+* The request reached our network successfully.
+* A gateway, proxy, or load balancer attempted to communicate with an upstream service.
+* The upstream service returned an invalid or unexpected response.
+* The request could not be completed successfully.
+
+In most cases, the issue is temporary and does not indicate a problem with your account, subscription, or data.
+
+Common Causes of 502 Errors
+
+A 502 Bad Gateway error may occur due to one or more of the following reasons:
+
+Temporary Deployment Activities
+
+During platform updates or maintenance deployments, backend services may briefly restart or become unavailable while new versions are released.
+
+Network Connectivity Interruptions
+
+Short-lived communication issues between servers may prevent successful request processing.
+
+Infrastructure Scaling Events
+
+When services automatically scale to accommodate changing traffic levels, temporary routing disruptions can occasionally occur.
+
+High Traffic Volume
+
+Sudden increases in request volume may place additional pressure on backend systems and cause temporary response failures.
+
+Third-Party Service Dependencies
+
+Some platform features rely on external services or integrations. If an external dependency becomes unavailable, certain requests may return a 502 response.
+
+Gateway or Proxy Failures
+
+Load balancers, reverse proxies, or API gateways may occasionally experience temporary issues while communicating with backend services.
+
+Recommended Troubleshooting Steps
+
+Step 1: Check the Status Page
+
+Before performing any additional troubleshooting, review the platform status page to determine whether an active incident or maintenance event has been reported.
+
+The status page provides information regarding:
+
+* Service availability.
+* Active incidents.
+* Scheduled maintenance.
+* Ongoing investigations.
+* Resolution progress updates.
+
+If an incident is already reported, our engineering team is actively working to restore normal service.
+
+Step 2: Retry the Request
+
+Many 502 errors are transient and resolve automatically.
+
+Wait approximately 30 to 60 seconds before retrying the action.
+
+For API integrations, implement automatic retry logic with exponential backoff rather than immediately repeating requests.
+
+Recommended retry intervals include:
+
+* First retry after 1 second.
+* Second retry after 2 seconds.
+* Third retry after 4 seconds.
+* Fourth retry after 8 seconds.
+
+This approach helps reduce load on recovering systems.
+
+Step 3: Refresh the Browser
+
+If the issue occurs within the web application:
+
+* Refresh the page.
+* Open the application in a new browser tab.
+* Sign out and sign back in if necessary.
+
+Temporary session-related issues may occasionally be resolved through a fresh page load.
+
+Step 4: Clear Browser Cache
+
+Cached files or outdated application resources may occasionally contribute to unexpected behavior.
+
+Consider:
+
+* Clearing browser cache.
+* Clearing cookies for the platform domain.
+* Performing a hard refresh.
+* Opening the application in a private or incognito window.
+
+After clearing cached data, attempt the operation again.
+
+Step 5: Verify Network Connectivity
+
+Confirm that your internet connection is functioning normally.
+
+You may also test:
+
+* Alternative networks.
+* Different browsers.
+* Another device.
+* VPN-disabled connections if applicable.
+
+This can help identify whether the issue is environment-specific.
+
+Troubleshooting API Requests
+
+If you are integrating with the platform through the API and encounter a 502 response:
+
+* Log the complete response details.
+* Record timestamps of failed requests.
+* Implement retry mechanisms.
+* Avoid rapid retry loops.
+* Monitor error frequency.
+* Check for correlated platform incidents.
+
+Temporary backend failures should generally be handled gracefully by client applications.
+
+Example Response
+
+HTTP Status Code:
+
+502 Bad Gateway
+
+Example response body:
+
+{
+"error": "Bad Gateway",
+"message": "Upstream service unavailable"
+}
+
+Actual responses may vary depending on the endpoint and infrastructure layer involved.
+
+When to Contact Support
+
+If the issue persists for more than 5 minutes after completing the recommended troubleshooting steps, please open a high-priority support ticket.
+
+Providing detailed diagnostic information can significantly accelerate investigation and resolution.
+
+Include the following information whenever possible:
+
+* Time of occurrence.
+* Account or workspace identifier.
+* Affected API endpoint or page URL.
+* Request ID if available.
+* Screenshots of error messages.
+* Browser and version information.
+* API request and response details.
+* Steps taken before the error occurred.
+
+Information Helpful for Engineering Teams
+
+When reporting recurring 502 errors, the following details are especially valuable:
+
+* Frequency of occurrence.
+* Geographic region.
+* Network environment.
+* Browser type.
+* API client details.
+* Error logs.
+* Correlation with specific workflows or integrations.
+
+Preventing Future Impact
+
+While occasional infrastructure-related 502 responses cannot always be avoided, applications can reduce operational impact by:
+
+* Implementing retry mechanisms.
+* Using exponential backoff strategies.
+* Monitoring API health.
+* Logging transient failures.
+* Handling temporary outages gracefully.
+* Monitoring the platform status page regularly.
+
+Frequently Asked Questions
+
+Q: Is a 502 Bad Gateway error caused by my account settings?
+A: Typically no. A 502 error usually indicates a temporary communication problem between infrastructure components.
+
+Q: Does a 502 error mean my data was lost?
+A: No. A 502 response generally indicates that a request could not be completed. It does not automatically imply data loss.
+
+Q: Should I keep refreshing repeatedly?
+A: Excessive refresh attempts are not recommended. Wait briefly between retries to allow systems time to recover.
+
+Q: How long do 502 errors usually last?
+A: Most temporary 502 errors are resolved within a few seconds or minutes depending on the underlying cause.
+
+Q: Should API clients automatically retry 502 responses?
+A: Yes. Implementing controlled retries with exponential backoff is considered a best practice for handling temporary gateway failures.
+
+If the error continues beyond a few minutes or significantly impacts business operations, please contact support immediately with relevant diagnostic information so our team can investigate further.

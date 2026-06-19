@@ -1,0 +1,172 @@
+Title: Downgrading Your Subscription Plan
+
+Customers may downgrade their subscription plan at any time through the account billing settings. Downgrading allows organizations to move to a lower-tier plan that better matches their current usage, team size, feature requirements, or budget.
+
+Before proceeding with a downgrade, it is important to understand how subscription changes are applied and how reduced plan limits may affect your account, users, data, and available features.
+
+How to Downgrade Your Plan
+
+To initiate a downgrade:
+
+1. Sign in to your account with administrative privileges.
+2. Navigate to Settings > Billing > Plan.
+3. Review the available subscription plans.
+4. Select the desired lower-tier plan.
+5. Confirm the downgrade request.
+
+Once submitted, your account will remain on the current plan until the end of the active billing cycle.
+
+When Downgrades Take Effect
+
+Unlike upgrades, which may take effect immediately, subscription downgrades are scheduled to occur at the end of the current billing period.
+
+This means:
+
+* You retain access to your existing plan features until the billing cycle expires.
+* No immediate feature restrictions are applied after submitting the downgrade request.
+* Users can continue working normally until the effective downgrade date.
+* Billing continues under the current subscription until the next renewal date.
+
+On the next billing renewal, your subscription will automatically transition to the selected lower-tier plan.
+
+Benefits of End-of-Cycle Downgrades
+
+Scheduling downgrades for the end of the billing cycle helps organizations:
+
+* Utilize services they have already paid for.
+* Prepare for upcoming feature changes.
+* Review storage usage and account limits.
+* Export important data if necessary.
+* Inform team members about upcoming restrictions.
+
+Feature Access After Downgrading
+
+Different subscription plans include different capabilities, limits, and service levels.
+
+After your downgrade becomes active, certain premium features available in your previous plan may no longer be accessible.
+
+Examples may include:
+
+* Advanced analytics and reporting.
+* Premium integrations.
+* Extended API access.
+* Advanced security controls.
+* Custom branding features.
+* Increased automation limits.
+* Priority support services.
+* Enterprise administration tools.
+
+Any feature not included in the downgraded plan may become unavailable once the new subscription takes effect.
+
+Storage and Usage Limits
+
+Lower-tier plans often include reduced resource allocations.
+
+Examples include:
+
+* Lower storage capacity.
+* Fewer user seats.
+* Reduced API request quotas.
+* Smaller file upload limits.
+* Lower automation limits.
+* Reduced project or workspace allowances.
+
+If your current usage exceeds the limits of the selected plan, additional actions may be required before or after the downgrade becomes effective.
+
+Data Retention Considerations
+
+When moving to a lower-tier plan, some data may exceed the storage or usage limits permitted under the new subscription.
+
+Depending on platform policies, the following may occur:
+
+* New uploads may be restricted.
+* Additional data creation may be blocked.
+* Certain historical records may become inaccessible.
+* Advanced reporting data may no longer be available.
+* Premium feature-generated content may become read-only.
+
+To avoid unexpected disruptions, review your current account usage before downgrading.
+
+Exporting Data Before Downgrading
+
+We strongly recommend exporting any important data before your current billing cycle ends.
+
+Examples of information that may be worth exporting include:
+
+* Reports and dashboards.
+* Customer records.
+* Analytics data.
+* Audit logs.
+* Project files.
+* Integration configurations.
+* Historical activity records.
+* Workspace documents.
+
+Exporting data before the downgrade becomes effective helps ensure continued access to critical information even if plan limitations change.
+
+Preparing for a Downgrade
+
+Before confirming your downgrade request, consider the following checklist:
+
+* Review the features included in the new plan.
+* Compare storage and usage limits.
+* Verify active user counts.
+* Export critical business data.
+* Review integrations and automations.
+* Inform affected team members.
+* Download required reports and records.
+* Confirm that essential workflows will continue to function.
+
+Subscription Billing After Downgrading
+
+The lower subscription price will generally take effect at the start of the next billing cycle.
+
+Until the downgrade becomes active:
+
+* Current billing remains unchanged.
+* Existing subscription terms continue to apply.
+* No refunds are issued for unused portions of the active billing period unless otherwise stated in your agreement.
+
+After renewal, future invoices will reflect the pricing associated with the selected lower-tier plan.
+
+Changing Your Mind Before the Effective Date
+
+If the downgrade has been scheduled but has not yet taken effect, administrators may be able to modify or cancel the pending change from the billing settings page.
+
+Availability of this option may vary depending on account status and subscription policies.
+
+Common Issues and Questions
+
+I downgraded my plan but still see premium features.
+
+This is expected. Downgrades become active at the end of the current billing cycle, so premium features remain available until that date.
+
+Will my data be deleted immediately?
+
+No. Submitting a downgrade request does not immediately remove data. However, account access and storage allowances may change once the new plan becomes active.
+
+Can I upgrade again after downgrading?
+
+Yes. Most accounts can upgrade at any time by selecting a higher-tier subscription plan from the billing settings.
+
+What happens if my storage exceeds the new plan limit?
+
+Depending on platform policies, you may be prevented from adding new data until usage falls below the allowed threshold. Exporting and reviewing data before downgrading is strongly recommended.
+
+Will my users lose access immediately?
+
+No. Existing access remains available until the current billing cycle ends and the downgrade becomes effective.
+
+Best Practices
+
+To ensure a smooth transition when moving to a lower-tier plan:
+
+* Review plan differences carefully.
+* Export important information in advance.
+* Audit storage consumption.
+* Remove unnecessary data.
+* Communicate upcoming changes to your team.
+* Verify critical integrations and workflows.
+* Monitor account usage after the downgrade becomes active.
+
+Following these steps can help minimize disruptions and ensure your organization continues operating effectively under the new subscription plan.
