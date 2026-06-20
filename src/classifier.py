@@ -1,4 +1,3 @@
-# src/classifier.py
 import os
 import json
 import time
@@ -64,16 +63,3 @@ def classify_customer_persona(user_message: str, max_retries=3) -> dict:
             # Wait before trying again (Exponential backoff: 2s, 4s, 8s...) + jitter
             sleep_time = (2 ** attempt) + random.uniform(0, 1)
             time.sleep(sleep_time)
-
-# --- SPRINT 2 CLASSIFIER TEST RUNNER ---
-if __name__ == "__main__":
-    test_msgs = [
-        "Our production API key stopped working with a 401 Unauthorized block. Check our logs immediately.",
-        "I've tried resetting this stupid password five times and the link is broken! Help me NOW!",
-        "The recent downtime violated our SLA. I need an executive summary of the impact and a timeline for a permanent fix."
-    ]
-    
-    for msg in test_msgs:
-        print(f"\nMessage: '{msg}'")
-        result = classify_customer_persona(msg)
-        print(f"Detected Persona: {result['persona']} (Reason: {result['reasoning']})")

@@ -1,4 +1,3 @@
-# src/generator.py
 import os
 import json
 import time
@@ -137,7 +136,7 @@ class AdaptiveAgent:
         # 7. Generate Final Response via Gemini (WITH GRACEFUL FALLBACK)
         try:
             response = self.client.models.generate_content(
-                model='gemini-2.5-flash',
+                model='gemini-3.5-flash',
                 contents=user_query,
                 config=types.GenerateContentConfig(
                     system_instruction=full_system_prompt,
@@ -172,25 +171,3 @@ class AdaptiveAgent:
         self.save_to_cache(user_query, final_response)
         
         return final_response
-
-# # --- SPRINT 2 & 3 GENERATOR TEST RUNNER ---
-# if __name__ == "__main__":
-#     agent = AdaptiveAgent()
-    
-#     test_queries = [
-#         "How do I reset my password? I am so annoyed right now, I need to get in!",
-#         "What are the header parameter requirements for your bearer token auth implementation?",
-#         # Ask the exact same question again to test the cache!
-#         "How do I reset my password? I am so annoyed right now, I need to get in!", 
-#     ]
-    
-#     for query in test_queries:
-#         print(f"\n{'='*50}\nUSER: {query}")
-#         result = agent.generate_response(query)
-#         print(f"DETECTED PERSONA: {result['persona']}")
-#         print(f"ESCALATED: {result['escalated']}")
-#         print(f"RESPONSE:\n{result['response'][:150]}...") # Truncated for readability
-        
-#         if result['escalated'] and 'handoff_summary' in result:
-#             print("\n--- GENERATED HANDOFF JSON ---")
-#             print(result['handoff_summary'])

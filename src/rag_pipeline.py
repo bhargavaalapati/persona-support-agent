@@ -96,24 +96,3 @@ class LocalRAGPipeline:
                     "score": score
                 })
         return retrieved_items
-
-# --- SPRINT 1 TEST RUNNER ---
-if __name__ == "__main__":
-    if not os.path.exists("data"):
-        print("Error: 'data' folder not found.")
-        exit()
-        
-    pipeline = LocalRAGPipeline()
-    
-    # 1. Run Ingestion (Should not hit any rate limits now!)
-    pipeline.ingest_directory("data")
-    
-    # 2. Test Retrieval
-    test_query = "How do I reset my password?"
-    print(f"\nTesting Retrieval for query: '{test_query}'")
-    results = pipeline.retrieve_context(test_query)
-    
-    for idx, res in enumerate(results):
-        print(f"\n--- Result {idx+1} (Score: {res['score']:.2f}) ---")
-        print(f"Source: {res['source']}")
-        print(f"Text: {res['text'][:150]}...")
